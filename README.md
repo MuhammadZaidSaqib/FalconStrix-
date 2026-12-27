@@ -1,6 +1,6 @@
 # FalconStrix
 
-**The Ultimate Linux Host Intrusion Detection Engine**
+**The Ultimate Linux Host Intrusion Detection Engine.**
 
 FalconStrix provides real-time, low-level process monitoring and automated threat response through a high-performance C++ engine and an intelligent Python backend. It bridges the Linux security gap by protecting infrastructure against modern, fileless adversaries and living-off-the-land techniques.
 
